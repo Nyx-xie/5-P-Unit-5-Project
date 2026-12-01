@@ -1,12 +1,12 @@
 <!-- Unit 5 Project
 Requirements
-[  ] <div> and <span>
+[  x] <div> and <span>
 [  ] border:, margin:, and padding: 
-[  ] Three Images
+[  x] Three Images
 
 Select TWO Additional Features to Add  
 [ no ] Feature 1 - Flexbox
-[ no ] Feature 2 - Flip Card
+[ x ] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
 [ no ] Feature 4 - Linear Gradient
 [ no ] Feature 5 - Use <details> and <summary>
@@ -26,12 +26,13 @@ Select TWO Additional Features to Add
 body{ background-color: rgb(255, 132, 186);
      text-align: center;
       font-family: "Lavishly Yours", cursive;
+      font-size: xx-large;
   }
 
   .flip-card {
   background-color: transparent;
-  width: 300px;
-  height:300px;
+  width: 600px;
+  height:600px;
   perspective: 1000px;
   
 }
@@ -68,21 +69,34 @@ body{ background-color: rgb(255, 132, 186);
   color: rgb(255, 0, 149);
   transform: rotateY(180deg);
 }
+table{ margin:auto;}
   </style>
 </head>
 <body>
+  <center>
+    <img id="banner" src
 <div class="flip-card">
   <div class="flip-card-inner">
     <div class="flip-card-front">
-      <img src="https://i.pinimg.com/originals/22/db/47/22db47c2519d77d0af2f0135c4445750.jpg" alt="Avatar" style="width:300px;height:300px;">
+      <img src="https://i.pinimg.com/originals/22/db/47/22db47c2519d77d0af2f0135c4445750.jpg" alt="Avatar" style="width:600px;height:600px;">
     </div>
     <div class="flip-card-back">
       <h1><strong>You are Offically Invited to <br> the Nyx landia Masquerade Ball </strong></h1>
-      <p>Hosted by King Nyx of Nyx Landia</p>
-      <p><em>Long may they reign</em></p>
+      <p><em>Hosted by King Nyx of Nyx Landia</em></p>
+      <table>
+        <thead>
+          <tr>
+            <th><img src="https://marketplace.canva.com/pYX7I/MAG0lVpYX7I/1/tl/canva-cute-cartoon-unicorn-illustration-MAG0lVpYX7I.png" alt=" cute 
+              unicorn" width=110px></th>
+              <td><em>Long may they reign.</em></td>
+              <th><img src="https://static.vecteezy.com/system/resources/previews/073/096/861/non_2x/adorable-pink-fairy-in-flight-44-free-png.png" alt="cute fairy" width=125px></th>
+          </tr>
+        </thead>
+      </table>
     </div>
   </div>
 </div>
+  </center>
  
 
 </body>
